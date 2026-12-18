@@ -1,0 +1,10 @@
+# LUNA16 dataset (~112 GB) — download separately, see candidate_info.py / LUNA_DATA_DIR
+LUNA Dataset/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
