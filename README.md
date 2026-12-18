@@ -31,13 +31,11 @@ export LUNA_DATA_DIR="/path/to/LUNA Dataset"
 
 ## Setup
 
-You need Python 3.8 or newer.
-
-- `candidate_info.py` uses only the standard library.
-- The notebook also needs:
+- `candidate_info.py` uses only the standard library and runs on Python 3.8 or newer.
+- The notebook needs Python 3.11 or newer and the packages in [`requirements.txt`](requirements.txt):
 
   ```bash
-  pip install numpy pandas matplotlib jupyter
+  pip install -r requirements.txt
   ```
 
 ## Usage
