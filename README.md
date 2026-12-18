@@ -65,4 +65,4 @@ by_scan = get_candidate_info_dict()                    # {series_uid: [candidate
 mhd_path, raw_path = get_ct_paths(c.series_uid)
 ```
 
-The notebook looks for `annotations.csv` in the folder Jupyter runs from and in that folder's parent. Start Jupyter from the dataset folder, or from a folder directly inside it.
+The notebook finds the data the same way as `candidate_info.py` (including `LUNA_DATA_DIR`). You can start Jupyter from `Code/` or from the project root. Its last section draws CT slices from the extracted `subset0/` folder.
