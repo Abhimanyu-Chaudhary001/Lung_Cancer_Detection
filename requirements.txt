@@ -1,8 +1,9 @@
 # Python 3.11+ (tested with 3.11.18 in the lung_cancer_detection conda env).
-# Code/candidate_info.py needs only the standard library; these are for Code/explore.ipynb.
+# Code/candidate_info.py needs only the standard library.
 numpy>=2.4.6
 pandas>=3.1.2
 matplotlib>=3.11.2
+SimpleITK>=2.5.8      # Code/ct.py: reads .mhd/.raw CT scans
 
 # Running the notebook (in VS Code/Jupyter, or headless with nbconvert)
 ipykernel>=7.4.0
